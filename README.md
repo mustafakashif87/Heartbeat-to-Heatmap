@@ -1,4 +1,4 @@
-# DS3002 Assignment 4 — Heartbeat to Heatmap
+# Heartbeat to Heatmap
 
 Unsupervised Learning, Ensemble Methods & Neural Networks  
 **Course:** DS-3002 Data Mining | FAST-NUCES | BSDS | Spring 2026  
